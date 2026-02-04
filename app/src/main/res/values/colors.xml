@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bmwBlue">#0066B1</color>
+    <color name="bmwRed">#E60C2C</color>
+    <color name="bmwBlack">#1C1C1C</color>
+    <color name="bmwTextDark">#212121</color>
+    <color name="bmwBackground">#F5F5F5</color>
+    <color name="bmwDarkGray">#757575</color>
+    <color name="bmwlightGray">#F5F5F5</color>
+</resources>

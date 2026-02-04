@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Car Service Booking App Client</string>
+    <string name="service_type_prompt">Select a service type</string>
+    <string name="garage_branch_prompt">Select a garage branch</string>
+    <string-array name="service_types_array">
+        <item>Oil Change</item>
+        <item>Tire Rotation</item>
+        <item>Brake Inspection</item>
+        <item>Engine Check</item>
+    </string-array>
+
+    <string-array name="garage_branches_array">
+        <item>Westlands</item>
+        <item>Karen</item>
+        <item>CBD</item>
+        <item>Ngong Road</item>
+    </string-array>
+
+    <string-array name="branches_array">
+        <item>Buruburu</item>
+        <item>Karen</item>
+        <item>Roysambu</item>
+        <item>CBD</item>
+    </string-array>
+
+</resources>
